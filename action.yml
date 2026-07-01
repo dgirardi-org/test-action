@@ -1,0 +1,9 @@
+name: "Test action"
+description: "Does nothing, hopefully"
+branding:
+  icon: "check-circle"
+  color: "yellow"
+
+runs:
+  using: "node24"
+  main: "index.js"
